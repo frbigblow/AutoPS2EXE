@@ -1,0 +1,16 @@
+{
+  "_name": "ps2exe",
+  "Back": "#1E1E2E",
+  "Panel": "#2A2A3C",
+  "Control": "#363649",
+  "ControlHover": "#45455C",
+  "Text": "#E6E6F0",
+  "Muted": "#9A9AB0",
+  "Accent": "#6C5CE7",
+  "AccentText": "#FFFFFF",
+  "Border": "#4B4B66",
+  "Warning": "#FF7B86",
+  "DarkTitleBar": true,
+  "FontName": "Segoe UI",
+  "FontSize": 9.5
+}
